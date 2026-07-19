@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="176" viewBox="0 0 560 176" role="img" aria-labelledby="ptitle pdesc">
+  <title id="ptitle">Link Building Outreach Agent pipeline</title>
+  <desc id="pdesc">Discover, qualify, and contact link-building prospects, draft personalized outreach, then track replies and follow-ups</desc>
+  <rect width="560" height="176" rx="14" fill="#1c1917"/>
+  <rect x="1.5" y="1.5" width="557" height="173" rx="12.5" fill="none" stroke="#44403c"/>
+  <text x="280" y="28" fill="#a8a29e" text-anchor="middle" font-family="system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="11" font-weight="700" letter-spacing="1.5">DISCOVER &#183; QUALIFY &#183; OUTREACH &#183; TRACK</text>
+
+  <!-- Stage 1 -->
+  <g transform="translate(15 44)">
+    <rect width="122" height="96" rx="10" fill="#292524" stroke="#38bdf8" stroke-width="1.5"/>
+    <text x="61" y="24" fill="#7dd3fc" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" letter-spacing="0.5">DISCOVER</text>
+    <text x="61" y="46" fill="#e7e5e4" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5">Niche-relevant</text>
+    <text x="61" y="60" fill="#e7e5e4" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5">site search</text>
+    <text x="61" y="82" fill="#a8a29e" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9">prospect-finder</text>
+  </g>
+
+  <path d="M137 92 L 151 92" stroke="#38bdf8" stroke-width="2" fill="none" marker-end="url(#arrow1)"/>
+
+  <!-- Stage 2 -->
+  <g transform="translate(151 44)">
+    <rect width="122" height="96" rx="10" fill="#292524" stroke="#f59e0b" stroke-width="1.5"/>
+    <text x="61" y="24" fill="#fcd34d" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" letter-spacing="0.5">QUALIFY</text>
+    <text x="61" y="46" fill="#e7e5e4" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5">Guest-post fit</text>
+    <text x="61" y="60" fill="#e7e5e4" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5">+ real contact</text>
+    <text x="61" y="82" fill="#a8a29e" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9">guest-post-qualifier</text>
+  </g>
+
+  <path d="M273 92 L 287 92" stroke="#f59e0b" stroke-width="2" fill="none" marker-end="url(#arrow2)"/>
+
+  <!-- Stage 3 -->
+  <g transform="translate(287 44)">
+    <rect width="122" height="96" rx="10" fill="#292524" stroke="#fb7185" stroke-width="1.5"/>
+    <text x="61" y="24" fill="#fda4af" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" letter-spacing="0.5">OUTREACH</text>
+    <text x="61" y="46" fill="#e7e5e4" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5">Personalized</text>
+    <text x="61" y="60" fill="#e7e5e4" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5">email draft</text>
+    <text x="61" y="82" fill="#a8a29e" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9">outreach-drafter</text>
+  </g>
+
+  <path d="M409 92 L 423 92" stroke="#fb7185" stroke-width="2" fill="none" marker-end="url(#arrow3)"/>
+
+  <!-- Stage 4 -->
+  <g transform="translate(423 44)">
+    <rect width="122" height="96" rx="10" fill="#292524" stroke="#34d399" stroke-width="1.5"/>
+    <text x="61" y="24" fill="#6ee7b7" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" letter-spacing="0.5">TRACK</text>
+    <text x="61" y="46" fill="#e7e5e4" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5">Replies +</text>
+    <text x="61" y="60" fill="#e7e5e4" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5">follow-ups</text>
+    <text x="61" y="82" fill="#a8a29e" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9">response-tracker</text>
+  </g>
+
+  <defs>
+    <marker id="arrow1" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0 0 L 6 3 L 0 6 Z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrow2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0 0 L 6 3 L 0 6 Z" fill="#f59e0b"/>
+    </marker>
+    <marker id="arrow3" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0 0 L 6 3 L 0 6 Z" fill="#fb7185"/>
+    </marker>
+  </defs>
+</svg>
