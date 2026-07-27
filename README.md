@@ -5,9 +5,12 @@
   Turns a niche or topic into personalized outreach drafts and a tracked pipeline, built on Zo Computer and compatible with Claude AI.
 </p>
 
-<p align="center">
-  <img src="assets/zo-logo.png" alt="Zo Computer" width="64" /> <img src="assets/claude-logo.png" alt="Claude AI" width="64" />
-</p>
+<table align="center">
+  <tr>
+    <td align="center"><img src="assets/zo-logo.png" alt="Zo Computer" width="64" /></td>
+    <td align="center"><img src="assets/claude-logo.png" alt="Claude AI" width="64" /></td>
+  </tr>
+</table>
 
 <p align="center">
   <img src="assets/pipeline-diagram.svg" alt="Discover to Qualify to Outreach to Track pipeline" width="560" />
